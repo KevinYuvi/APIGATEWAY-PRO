@@ -1,9 +1,5 @@
-# La Tri — Aplicación Móvil
+# APIGATEWAY-PRO
 
-Aplicación móvil desarrollada en **React Native con Expo** que presenta información de selecciones de fútbol, con autenticación de usuarios e interfaz de navegación por pestañas.
-
-**Autor:** Marlon Tituaña
-**Materia:** Dispositivos Móviles — Universidad Central del Ecuador
 
 ---
 
